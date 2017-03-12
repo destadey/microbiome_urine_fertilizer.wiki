@@ -14,9 +14,17 @@ It sounds like a few sequences at the beginning and at the end should be removed
 trimming was done with sickle tool with the paired end setting (sickle pe)
 
 first unzip the fastq files
+
+
 `gunzip ./*.fastq.gz`
+
+
 then use sickle pe
+
+
 `module load sickle/1.0`
+
+
 `for i in ./*_1.fastq; do prefix=$(basename $i_1.fastq)\
   sickle pe -f ${prefix}_1.fastq -r ${prefix}_2.fastq -t sanger -o ${prefix}out_1.fastq -p ${prefix}out_2.fastq \
   -s ${prefix}singles.fastq -q 25 ; done`
