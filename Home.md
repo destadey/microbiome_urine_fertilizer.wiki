@@ -64,8 +64,7 @@ We will be running Bracken in the shell
 
 `module load Bracken
 
-export KRAKEN_DB=/export/databases/kraken/standard_kraken_db_20150701 ## locate the path to the database
-## we also need to load perl module
+export KRAKEN_DB=/export/databases/kraken/standard_kraken_db_20150701 ## locate the path to the database ## we also need to load perl module
 module load perl/5.18.4 #for planetsmasher
 find -L ${KRAKEN_DB}/library -name "*.fna" -o -name "*.fa" -o -name "*.fasta" > genomes.list ## modifying the files in the database and putting them in a file named genomes.list
 cat $(grep -v '^#' genomes.list) > genomes.fasta ## selecting lines in the genomes.list file that do not contain the quality identifier ^# and saving it in genomes.fasta`
