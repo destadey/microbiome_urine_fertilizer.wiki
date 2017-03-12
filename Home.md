@@ -37,9 +37,7 @@ Interestingly, Kraken uses unassembled reads as an input and processes them into
 For a bunch of files, it is better to write a batch script and submit the job, as below:
 
 `#!/bin/bash
-#SBATCH -n 10
-#SBATCH -p batch
-#SBATCH -J KRAKEN
+ 
 export KRAKEN_DB=/export/data/bio/kraken/db
 
 module load kraken
