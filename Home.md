@@ -1,7 +1,7 @@
 Welcome to the microbiome_urine_fertilizer wiki!
 
 # Workflow for metagenomic analysis of urine microbiome
-## Quality check of the reads was done using fastqc tool
+## Quality check of the reads using fastqc tool
 
 `module load fastqc/0.11.3`
 `for i in ./*.fastq.gz; do fastqc $i; done`
