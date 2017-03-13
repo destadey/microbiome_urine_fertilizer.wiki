@@ -40,10 +40,12 @@ For a bunch of files, it is better to write a batch script and submit the job, a
  
 export KRAKEN_DB=/export/data/bio/kraken/db
 
-module load kraken
-mkdir kraken_results
-for i in *_1.fastq.gz
-do
+`module load kraken`
+
+
+`mkdir kraken_results`
+`for i in *_1.fastq.gz`
+`do`
 
 
     prefix=$(basename $i _1.fastq.gz)
